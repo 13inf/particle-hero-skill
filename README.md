@@ -116,7 +116,7 @@ git clone https://github.com/13inf/particle-hero-skill.git ~/.codex/skills/parti
 
 ### 许可证
 
-[MIT](LICENSE)。
+[MITNC-1.0](LICENSE)。
 
 ## English
 
@@ -246,7 +246,7 @@ You can also specify the background color, particle color, artwork position, and
 
 ### License
 
-[MIT](LICENSE).
+[MITNC-1.0](LICENSE).
 
 ## 效果预览 / Preview
 
